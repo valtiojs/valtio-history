@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[packages/history-utility/src/index.ts:34](https://github.com/valtiojs/valtio-history/blob/523f5f9/packages/history-utility/src/index.ts#L34)
+[packages/history-utility/src/index.ts:34](https://github.com/valtiojs/valtio-history/blob/3cbd8a9/packages/history-utility/src/index.ts#L34)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[packages/history-utility/src/index.ts:15](https://github.com/valtiojs/valtio-history/blob/523f5f9/packages/history-utility/src/index.ts#L15)
+[packages/history-utility/src/index.ts:15](https://github.com/valtiojs/valtio-history/blob/3cbd8a9/packages/history-utility/src/index.ts#L15)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[packages/history-utility/src/index.ts:51](https://github.com/valtiojs/valtio-history/blob/523f5f9/packages/history-utility/src/index.ts#L51)
+[packages/history-utility/src/index.ts:51](https://github.com/valtiojs/valtio-history/blob/3cbd8a9/packages/history-utility/src/index.ts#L51)
 
 ## Functions
 
@@ -149,4 +149,4 @@ const state = proxyWithHistory({
 
 #### Defined in
 
-[packages/history-utility/src/index.ts:107](https://github.com/valtiojs/valtio-history/blob/523f5f9/packages/history-utility/src/index.ts#L107)
+[packages/history-utility/src/index.ts:107](https://github.com/valtiojs/valtio-history/blob/3cbd8a9/packages/history-utility/src/index.ts#L107)
